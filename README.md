@@ -1,3 +1,5 @@
+Live Link - https://shivam-workout-tracker.lovable.app
+
 # Lift Log
 
 Lift Log is a focused workout split tracker for planning training days, recording sets, and reviewing consistency over time. It keeps the weekly grid intentionally simple: choose a split, add your exercises, log the work, and save completed days for your history.
